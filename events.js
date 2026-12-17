@@ -64,7 +64,7 @@ const events = [
     location: "Hotel NH Eindhoven Conference Centre Koningshof, Locht 117, 5504 RM Eindhoven",
     description: "Er is een leven vòòr de Conference en er is een leven ná de Conference",
     image: "pictures/YWGC-2027.png",
-    url: "pictures/YWGC-2027.png"
+    url: "https://www.eventzilla.net/e/west-europe-yager-winter-growth-conference-2138695975"
   },
   {
     title: "Yager Winter Growth Conference (YWGC)",
@@ -72,7 +72,7 @@ const events = [
     location: "Hotel NH Eindhoven Conference Centre Koningshof, Locht 117, 5504 RM Eindhoven",
     description: "Er is een leven vòòr de Conference en er is een leven ná de Conference",
     image: "pictures/YWGC-2027.png",
-    url: "pictures/YWGC-2027.png"
+    url: "https://www.eventzilla.net/e/west-europe-yager-winter-growth-conference-2138695975"
   },
   {
     title: "Yager Summer Growth Conference (YSGC)",
